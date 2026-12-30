@@ -54,7 +54,11 @@
     {
       id: 'cause', label: 'Cause and effect', weight: 2,
       ask: 'Does the source show that one thing causes the other, or only that they happen together?',
-      patterns: [/\b(?:caus(?:es?|ed|ing)|leads? to|led to|results? in|resulted in|makes? (?:you|people|us|them)|prevent(?:s|ed)?|cure[sd]?|improve[sd]?|boost(?:s|ed)?|reduce[sd]?|increases|raises|lowers|triggers|kills|due to|because of|thanks to)\b/i]
+      patterns: [
+        /\b(?:caus(?:es?|ed|ing)|leads? to|led to|results? in|resulted in|makes? (?:you|people|us|them)|prevent(?:s|ed)?|cure[sd]?|improve[sd]?|boost(?:s|ed)?|reduce[sd]?|increases|raises|lowers|triggers|kills|due to|because of|thanks to)\b/i,
+        // Require a form of "be" so "the page linked to the report" stays unflagged.
+        /\b(?:is|are|was|were|be|been)\s+(?:(?:linked|tied)\s+to|associated\s+with)\b/i
+      ]
     },
     {
       id: 'date', label: 'Date', weight: 2,

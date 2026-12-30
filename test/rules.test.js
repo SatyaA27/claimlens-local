@@ -28,8 +28,17 @@ const CASES = {
     no: ['She studies law', 'The Earth is flat', 'He wrote a report on Monday']
   },
   cause: {
-    yes: ['Turmeric cures cancer', 'Phones cause headaches', 'Tea makes you live longer'],
-    no: ['The shop is in Paris', 'She works at the clinic']
+    yes: [
+      'Turmeric cures cancer', 'Phones cause headaches', 'Tea makes you live longer',
+      'Coffee is linked to cancer', 'Screen time is associated with poor sleep', 'Smoking is tied to heart disease',
+      'Delays ARE LINKED TO traffic', 'Rain was associated with lower turnout', 'Closures were tied to flooding',
+      'Noise may be linked to stress', 'Long commutes have been associated with fatigue'
+    ],
+    no: [
+      'The shop is in Paris', 'She works at the clinic',
+      'The page linked to the report', 'She tied the boat to the dock', 'They associated the song with summer',
+      'This linked to the report', 'The bundle is tied together'
+    ]
   },
   date: {
     yes: [
