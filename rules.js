@@ -97,7 +97,12 @@
     {
       id: 'recency', label: 'Vague timing', weight: 1,
       ask: 'When was this, exactly? Could it be old news?',
-      patterns: [/\b(?:latest|recent(?:ly)?|just (?:announced|released|confirmed|banned|approved)|today|yesterday|tonight|breaking|coming soon|(?:this|last|next) (?:week|month|year)|last night|new (?:study|studies|research|report|evidence|law|laws|rules?))\b/i]
+      patterns: [
+        /\b(?:latest|recent(?:ly)?|just (?:announced|released|confirmed|banned|approved)|today|yesterday|tonight|breaking|coming soon|(?:this|last|next) (?:week|month|year)|last night|new (?:study|studies|research|report|evidence|law|laws|rules?))\b/i,
+        // A date after the weekday anchors it. Plural days and times describe a regular schedule.
+        new RegExp(`\\b(?:on|last|this|next) (?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\\b` +
+          `(?! (?:mornings|afternoons|evenings|nights)\\b|,? (?:${DATE.source}))`, 'i')
+      ]
     },
     {
       id: 'sensational', label: 'Sensational wording', weight: 1,

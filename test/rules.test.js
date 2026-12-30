@@ -80,8 +80,16 @@ const CASES = {
     no: ['The mountain is high', 'At least five people came', 'It cost more than 200 dollars']
   },
   recency: {
-    yes: ['The latest rules are strict', 'It was announced yesterday', 'A new study was published'],
-    no: ['It opened in 2019', 'She bought new shoes']
+    yes: [
+      'The latest rules are strict', 'It was announced yesterday', 'A new study was published',
+      'The war started on Monday', 'The library opened this Tuesday', 'It happened last Wednesday',
+      'The train arrives next Thursday', 'The shop closed last Friday', 'On Saturday the market opened',
+      'The bridge closed on SUNDAY'
+    ],
+    no: [
+      'It opened in 2019', 'She bought new shoes', 'The shop is closed on Mondays',
+      'The class meets every Friday', 'The shop closed on Monday, May 4', 'The bus runs on Sunday mornings'
+    ]
   },
   sensational: {
     yes: [
